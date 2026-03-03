@@ -1,25 +1,33 @@
 # 👋 Hi, I'm Sundar Singh
 
-🐍 Beginner Python Developer  
-🚀 Learning programming step by step  
-💻 Exploring Git & GitHub  
+🐍 Python Beginner  
+📘 Currently learning Python fundamentals  
+🚀 Improving step by step  
 
 ---
 
-## 🔥 Currently Learning
-- Python Basics
-- Loops & Conditions
-- Data Types
-- Git & GitHub
+## 📚 What I'm Learning Right Now
+
+- Variables & Data Types  
+- Conditional Statements  
+- Loops  
+- Lists  
+- Basic Practice Programs  
 
 ---
 
-## 🎯 Goals
-- Become confident in Python
-- Build real projects
-- Learn OOP
-- Improve problem-solving skills
+## 🎯 My Goal
+
+To build strong Python fundamentals  
+and become confident in programming.
 
 ---
 
-Consistency > Motivation 💪
+## 📈 My Journey
+
+I am practicing daily and uploading my progress here.  
+Every small improvement counts 💪
+
+---
+
+Thanks for visiting my profile 🙂
