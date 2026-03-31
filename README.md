@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sundar Singh
+# 👋 Hi, I'm sandeep Singh
 
 🐍 Python Beginner  
 📘 Currently learning Python fundamentals  
